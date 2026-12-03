@@ -17,7 +17,8 @@
 2001:da8:1025::-2001:da8:1025:ffff:ffff:ffff:ffff:ffff
 2001:da8:1034::-2001:da8:1034:ffff:ffff:ffff:ffff:ffff
 2001:da8:1041::-2001:da8:1041:ffff:ffff:ffff:ffff:ffff
-2001:b011:e601:7300::-2001:b011:e601:73ff:ffff:ffff:ffff:ffff
+2001:41d0:700:b00::-2001:41d0:700:bff:ffff:ffff:ffff:ffff
+2001:41d0:1008:1200::-2001:41d0:1008:12ff:ffff:ffff:ffff:ffff
 2401:7580::-2401:7580:ffff:ffff:ffff:ffff:ffff:ffff
 2401:7b80::-2401:7b80:ffff:ffff:ffff:ffff:ffff:ffff
 2403:4280:1::-2403:4280:1:ffff:ffff:ffff:ffff:ffff
@@ -142,7 +143,9 @@
 240e:314:c000::-240e:314:c7ff:ffff:ffff:ffff:ffff:ffff
 240e:315:a000::-240e:315:bfff:ffff:ffff:ffff:ffff:ffff
 240e:315:c000::-240e:315:c7ff:ffff:ffff:ffff:ffff:ffff
+240e:341:172b:3200::-240e:341:172b:32ff:ffff:ffff:ffff:ffff
 240e:390:1a7e:1600::-240e:390:1a7e:16ff:ffff:ffff:ffff:ffff
+240e:390:481d:2a00::-240e:390:481d:2aff:ffff:ffff:ffff:ffff
 240e:3a0:1600::-240e:3a0:17ff:ffff:ffff:ffff:ffff:ffff
 240e:3a0:1800::-240e:3a0:19ff:ffff:ffff:ffff:ffff:ffff
 240e:3a0:1c00::-240e:3a0:1fff:ffff:ffff:ffff:ffff:ffff
@@ -164,6 +167,7 @@
 240e:3a3:2000::-240e:3a3:23ff:ffff:ffff:ffff:ffff:ffff
 240e:3a3:2400::-240e:3a3:25ff:ffff:ffff:ffff:ffff:ffff
 240e:3a5:3e33::-240e:3a5:3e33:ff:ffff:ffff:ffff:ffff
+240e:3b1:cdd2:a600::-240e:3b1:cdd2:a6ff:ffff:ffff:ffff:ffff
 240e:414:a000::-240e:414:bfff:ffff:ffff:ffff:ffff:ffff
 240e:414:c000::-240e:414:c7ff:ffff:ffff:ffff:ffff:ffff
 240e:478:1600::-240e:478:17ff:ffff:ffff:ffff:ffff:ffff
@@ -190,5 +194,6 @@
 240e:914:1002:4000::-240e:914:1002:4fff:ffff:ffff:ffff:ffff
 240e:978::-240e:97b:ffff:ffff:ffff:ffff:ffff:ffff
 240e:b8f:2df5:6300::-240e:b8f:2df5:63ff:ffff:ffff:ffff:ffff
+2604:a00:50:100::-2604:a00:50:1ff:ffff:ffff:ffff:ffff
 2a03:4000:3f:300::-2a03:4000:3f:3ff:ffff:ffff:ffff:ffff
 
