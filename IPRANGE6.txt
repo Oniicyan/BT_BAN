@@ -5,7 +5,6 @@
 2408:8256:351b:6400::-2408:8256:351b:64ff:ffff:ffff:ffff:ffff
 2408:8256:3523:f900::-2408:8256:3523:f9ff:ffff:ffff:ffff:ffff
 2408:8256:c082:4900::-2408:8256:c082:49ff:ffff:ffff:ffff:ffff
-2408:8362:c7:4c00::-2408:8362:c7:4cff:ffff:ffff:ffff:ffff
 2409:8a14:265:b800::-2409:8a14:265:b8ff:ffff:ffff:ffff:ffff
 2409:8a30:1610:2400::-2409:8a30:1610:24ff:ffff:ffff:ffff:ffff
 240e:3a0:3c03:5800::-240e:3a0:3c03:58ff:ffff:ffff:ffff:ffff
